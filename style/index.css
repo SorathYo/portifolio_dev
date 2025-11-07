@@ -1,3 +1,4 @@
+@import url(./header.css);
 
 * {
     margin: 0;
@@ -33,4 +34,15 @@
     --font-family-maven: "Maven Pro", sans-serif;
     --text-md: 16px/140% var(--font-family-maven);
     --text-sm: 14px/140% var(--font-family-maven);
+}
+
+h1 {
+    font: var(--title-lg);
+    color: var(--gray-100);
+    font-weight: 500;
+}
+
+p {
+    font: var(--text-md);
+    color: var(--gray-200);
 }

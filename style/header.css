@@ -1,0 +1,106 @@
+.fundo-do-header {
+    background-image: url(./../assets/Background_Intro.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    z-index: -1;
+}
+
+.fundo-do-header li {
+    background-color: var(--gray-400);
+    list-style: none;
+    color: var(--gray-200);
+    border-radius: 8px;
+    padding: 16px 8px;
+
+}
+
+.fundo-do-header .flex-language {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    width: 100%;
+    margin-top: 80px;
+}
+
+.fundo-do-header .container {
+    flex-direction: column;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 160px 120px;
+    display: flex;
+    justify-content: center;
+}
+
+.fundo-do-header .mini-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1>p {
+    font: var(--text-md);
+    color: var(--gray-300);
+}
+
+.fundo-do-header .mini-container p:nth-child(3) {
+    font: var(--text-md);
+    color: var(--gray-300);
+    margin-top: 20px;
+    text-align: center;
+    width: 100%;
+    max-width: 800px;
+}
+
+.fundo-do-header .mini-container p:nth-child(1) {
+    font: var(--text-md);
+    color: var(--gray-300);
+    margin: 54px 0px 8px;
+}
+
+.fundo-do-header #perfil {
+    position: relative;
+    width: 106px;
+    height: 112px;
+}
+
+.fundo-do-header #perfil img:last-child {
+    position: absolute;
+    width: 32px;
+    height: 32px;
+    bottom: 15px;
+    right: 0;
+}
+
+.fundo-do-header #perfil img:first-child {
+    object-fit: cover;
+    object-position: center;
+
+}
+
+.fundo-do-header .mini-container span:first-child {
+    color: var(--red);
+}
+
+.fundo-do-header .flex-language li {
+    color: var(--gray-200);
+    font: var(--text-md);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+    max-width: 114px;
+    height: 40px;
+}
+
+.fundo-do-header .flex-language li img {
+    width: 24px;
+    height: 24px;
+}
+
+.fundo-do-header .mini-container h1 {
+    text-align: center;
+}
