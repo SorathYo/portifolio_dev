@@ -104,3 +104,9 @@ h1>p {
 .fundo-do-header .mini-container h1 {
     text-align: center;
 }
+
+.seta {
+    display: flex;
+    justify-content: center;
+    margin-top: 95px;
+}
