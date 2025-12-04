@@ -50,4 +50,6 @@ p {
 
 .subtitle {
     font: var(--subtitle);
+    padding: 84px;
+    color: var(--red)
 }
