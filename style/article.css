@@ -1,3 +1,39 @@
 #fundo-article {
     background-color: #0D0E11;
 }
+
+#servicos-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+    padding: 120px 0px;
+}
+
+.card-servicos {
+    display: inline-grid;
+    border: solid 1px var(--gray-400);
+    width: 280px;
+    height: 200px;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+    padding: 20px;
+
+    &:txt2 {
+        font: var(--text-sm);
+        color: var(--gray-200);
+        gap: 16px;
+        align-items: center;
+        justify-content: center;
+    }
+
+}
+
+.card-servicos h3 {
+    font: var(--text-sm);
+    color: var(--gray-100);
+    font-weight: bolder;
+    align-items: center;
+    padding-bottom: 20px;
+}
