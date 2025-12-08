@@ -25,18 +25,6 @@ section div {
     height: 330px;
 }
 
-/* .card-projeto {
-    display: flex;
-    flex-direction: column;
-    gap: 32px;
-    justify-content: center;
-    align-items: center;
-    background-color: var(--gray-400);
-    padding: 40px 120px;
-    width: 330px;
-    height: 380px;
-} */
-
 .aqui {
     display: flex;
     justify-content: center;
