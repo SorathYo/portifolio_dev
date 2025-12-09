@@ -5,3 +5,46 @@
     background-position: center;
     z-index: -1;
 }
+
+.aqui2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    width: 100%;
+    flex-direction: column;
+}
+
+.footer-title {
+    color: var(--gray-100);
+    font: var(--title-md);
+    font-weight: 800;
+    text-align: center;
+}
+
+.subtitle2 {
+    font: var(--subtitle);
+    padding-top: 8rem;
+    align-items: center;
+    text-align: center;
+}
+
+.card-contatos {
+    display: flex;
+    background-color: var(--gray-400);
+    margin-bottom: 1rem;
+    width: 25rem;
+    height: auto;
+    border-radius: 8px;
+    padding: 1.4rem 3.4rem 1.4rem 3.1rem;
+    justify-content: space-between;
+}
+
+.espaco-container {
+    margin-bottom: 3rem;
+}
+
+.contatos-container {
+    display: flex;
+
+}
